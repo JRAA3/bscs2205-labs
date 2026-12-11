@@ -11,3 +11,6 @@
 - **Finding:** Sandwhich is the main food that are getting wasted and Friday has the most wasted foods preparation.
 - **Limits:** The data only gives 2 days which is Monday and Friday.
 - **AI use:** I used AI on specific parts that I don't understand, and utilize AI to give me some more insights.
+
+  <img width="613" height="271" alt="image" src="https://github.com/user-attachments/assets/5300ae52-ac1a-4656-9b5b-abaa1586c544" />
+
