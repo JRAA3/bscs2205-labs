@@ -14,3 +14,5 @@
 
   <img width="613" height="271" alt="image" src="https://github.com/user-attachments/assets/5300ae52-ac1a-4656-9b5b-abaa1586c544" />
 
+## Lab 3
+- **Notebook:** `Lab3_LastName.ipynb` — Practiced Python variables, conditionals, loops, lists/dictionaries, CSV/text file I/O, and debugging AI-generated code with manual test verification.
